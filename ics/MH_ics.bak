@@ -2,7 +2,7 @@
 	(version 20241209)
 	(generator "kicad_symbol_editor")
 	(generator_version "9.0")
-	(symbol "BQ7791506PWR"
+	(symbol "BQ77915"
 		(pin_names
 			(offset 1.016)
 		)
@@ -18,7 +18,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "BQ7791506PWR"
+		(property "Value" "BQ77915"
 			(at -12.7 -33.02 0)
 			(effects
 				(font
@@ -125,7 +125,7 @@
 				(hide yes)
 			)
 		)
-		(symbol "BQ7791506PWR_0_0"
+		(symbol "BQ77915_0_0"
 			(rectangle
 				(start -12.7 -30.48)
 				(end 12.7 30.48)
