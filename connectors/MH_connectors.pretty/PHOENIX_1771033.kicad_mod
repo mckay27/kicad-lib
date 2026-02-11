@@ -323,14 +323,14 @@
 		(solder_mask_margin 0.102)
 		(uuid "f7767fb0-6f1f-4572-94fa-a9d723d8e9cf")
 	)
-	(pad "SH1" smd rect
+	(pad "SH" smd rect
 		(at -1.15 -3.7)
 		(size 2.3 5.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.102)
 		(uuid "83721d75-182a-4c46-80ef-0bf9121de0fb")
 	)
-	(pad "SH2" smd rect
+	(pad "SH" smd rect
 		(at 9.15 -3.7)
 		(size 2.3 5.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
