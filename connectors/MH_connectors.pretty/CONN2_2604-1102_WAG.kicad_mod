@@ -441,4 +441,15 @@
 		(uuid "db170197-f33f-4fee-be1e-34ad8aea5551")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/../../kicad-lib/connectors/3d-models/2604-1102.stp"
+		(offset
+			(xyz 7.3 -8.2 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 90)
+		)
+	)
 )

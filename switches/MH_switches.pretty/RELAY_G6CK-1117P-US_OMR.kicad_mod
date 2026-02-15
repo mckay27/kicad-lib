@@ -195,52 +195,6 @@
 		(layer "F.Fab")
 		(uuid "e61b4745-1eeb-4610-8a0e-8c564b9bf939")
 	)
-	(fp_text user "*"
-		(at -10.16 -24.980001 0)
-		(layer "F.SilkS")
-		(uuid "3a271abf-0a37-4e5a-ba00-e73d4da50b03")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(fp_text user "*"
-		(at -10.16 -24.980001 0)
-		(unlocked yes)
-		(layer "F.SilkS")
-		(uuid "e4a3f422-9e7c-4911-bb36-432a8b867c61")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(fp_text user "*"
-		(at -10.16 -22.940001 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(uuid "12382229-968f-4485-9e1c-5e5f0e4b35db")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(fp_text user "*"
-		(at -10.16 -22.940001 0)
-		(layer "F.Fab")
-		(uuid "b86e8712-3b8f-4018-8caf-22fc9bd6d829")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
 	(fp_text user "${REFERENCE}"
 		(at -5.08 -8.930001 0)
 		(unlocked yes)
@@ -302,4 +256,15 @@
 		(uuid "7742062f-87d1-4a01-b558-34fe13db6e2f")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/../../kicad-lib/switches/3d-models/G6CK_1117P_US.step"
+		(offset
+			(xyz -10.14 0.1 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 90)
+		)
+	)
 )

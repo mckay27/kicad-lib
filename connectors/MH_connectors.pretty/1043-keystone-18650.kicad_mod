@@ -157,4 +157,15 @@
 		(uuid "71f8d168-74c3-4130-828a-67461c466e4e")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/../../kicad-lib/connectors/3d-models/1043-keystone-18650.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
 )
