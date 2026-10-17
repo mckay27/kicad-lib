@@ -1,0 +1,221 @@
+(footprint "AG9905-MTB"
+	(version 20260901)
+	(generator "pcbnew")
+	(generator_version "10.99")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -11.5 0 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f9375565-af7b-4cfe-9534-c51d4fce0c31")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "AG9905-MTB"
+		(at 0 8.9 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "83c18ffe-8c5f-4327-85ee-f0b9379a6002")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9cbb02c3-be34-48db-9e6d-c04092169927")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b3a4f62a-13e3-4984-ba88-2278aeef502f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -10.605 -6.96)
+		(end 10.605 -6.96)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "05148174-1934-4ccd-8af9-d9e0c23585fe")
+	)
+	(fp_line
+		(start -10.605 -4.5)
+		(end -10.605 4.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dfab83b8-71c4-40d0-8331-55d59075a837")
+	)
+	(fp_line
+		(start -10.605 6.96)
+		(end 5.6 6.96)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3e0486ad-3f8e-4cb1-b0b2-bc4259be1211")
+	)
+	(fp_line
+		(start 10.605 -4.5)
+		(end 10.605 6.96)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9ba75c6e-e477-40b0-8698-f32da7a131f7")
+	)
+	(fp_circle
+		(center -10.023607 7.5)
+		(end -10.123607 7.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "a7f9b718-b187-4c1a-87f7-b7f7b7409ec1")
+	)
+	(fp_circle
+		(center -10.023607 7.5)
+		(end -10.123607 7.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "e70cc22f-a3fc-42e0-8bb6-d69bd69d3544")
+	)
+	(fp_rect
+		(start -11.605 -7.96)
+		(end 11.605 7.96)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "103a7aae-4542-408b-903c-044e11520dbf")
+	)
+	(fp_rect
+		(start -10.605 -6.96)
+		(end 10.605 6.96)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "18d837b0-8889-4ba5-b464-1f33cec971f7")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0.05 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8e071118-b376-455f-b6b7-ea7def002efc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -8.94 5.79)
+		(size 5 1.83)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b650234e-e4dd-4f0b-bbce-1cf3e588c18b")
+	)
+	(pad "2" smd rect
+		(at 6.91 5.47 90)
+		(size 5 1.83)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6f2734b3-390f-46ae-bbee-7e6827a36a97")
+	)
+	(pad "3" smd rect
+		(at 9.25 5.47 90)
+		(size 5 1.83)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "630a8485-bd34-4b4c-9b46-5b1316ee2904")
+	)
+	(pad "4" smd rect
+		(at 8.94 -5.79)
+		(size 5 1.83)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "215c3278-600d-41f8-aa9b-c281c23f6211")
+	)
+	(pad "5" smd rect
+		(at -8.94 -5.79)
+		(size 5 1.83)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c8f8e6bf-bfec-4203-ae71-05fbd8cfc902")
+	)
+	(zone
+		(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(uuid "2e4a788f-4e35-4ab2-a4fc-95ecd9bfadf2")
+		(hatch full 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour not_allowed)
+			(footprints not_allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -11.44 1.67) (xy -2.83 1.67) (xy -2.83 4.98) (xy 2.82 4.98) (xy 2.82 -2.08) (xy 11.44 -2.08)
+				(xy 11.44 0.92) (xy 5.82 0.92) (xy 5.82 7.98) (xy -5.83 7.98) (xy -5.83 4.67) (xy -11.44 4.67)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

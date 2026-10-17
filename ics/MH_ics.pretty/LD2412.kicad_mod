@@ -1,7 +1,7 @@
 (footprint "LD2412"
-	(version 20241229)
+	(version 20260901)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.99")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 0 0 0)
@@ -54,6 +54,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -14 -5.5)
 		(end 14 -5.5)
