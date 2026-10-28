@@ -218,4 +218,15 @@
 		)
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/../kicad-lib/power/3d-models/Ag9900MTB.step"
+		(offset
+			(xyz -8.266839 -5.802333 2.89888)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
 )
