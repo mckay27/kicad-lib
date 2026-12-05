@@ -1,5 +1,5 @@
 (kicad_symbol_lib
-	(version 20260830)
+	(version 20261130)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.99")
 	(symbol "ADE9000"
@@ -3122,7 +3122,7 @@
 			(pin bidirectional line
 				(at -10.16 0 0)
 				(length 2.54)
-				(name "G1"
+				(name "G2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3158,7 +3158,7 @@
 			(pin bidirectional line
 				(at 10.16 0 180)
 				(length 2.54)
-				(name "G2"
+				(name "G1"
 					(effects
 						(font
 							(size 1.27 1.27)
