@@ -1,184 +1,234 @@
-(footprint "254-keystone-18650"
-	(version 20241229)
-	(generator "pcbnew")
-	(generator_version "9.0")
-	(layer "F.Cu")
-	(property "Reference" "REF**"
-		(at 0 -6.5 0)
-		(unlocked yes)
-		(layer "F.SilkS")
-		(uuid "3e68a7ca-5d3f-4c51-bb6a-efcdb42d7805")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.1)
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "11.0")
+	(footprint "254-keystone-18650"
+		(layer "F.Cu")
+		(descr "Keystone 254 SMT battery retaining clip, pair of clips for one 18650 cell (18x65 mm), clip spacing L=40.2 mm (inner tail centres), 2 SMT tails per clip 16.0 mm apart, clip 19.9x11.1 mm, 16.6 mm high, https://www.keyelco.com/userAssets/file/M70p39.pdf")
+		(tags "battery clip 18650 Li-ion Keystone 254 SMT")
+		(property "Reference" "REF**"
+			(at 0 -10.3 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "3e68a7ca-5d3f-4c51-bb6a-efcdb42d7805")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
-	)
-	(property "Value" "254-keystone-18650"
-		(at 0 5 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(uuid "82594d21-29e7-4a43-a42e-8b412b366d9c")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
+		(property "Value" "254-keystone-18650"
+			(at 0 10.3 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "82594d21-29e7-4a43-a42e-8b412b366d9c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
-	)
-	(property "Datasheet" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "5f44b6c2-fe17-4c10-b200-f303280e9639")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
+		(property "Datasheet" "https://www.keyelco.com/userAssets/file/M70p39.pdf"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f44b6c2-fe17-4c10-b200-f303280e9639")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
-	)
-	(property "Description" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "6dfa7624-26e9-4f61-b3ac-f49250abf478")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
+		(property "Description" "Keystone 254 SMT battery retaining clip, pair of clips for one 18650 cell (18x65 mm), clip spacing L=40.2 mm (inner tail centres), 2 SMT tails per clip 16.0 mm apart, clip 19.9x11.1 mm, 16.6 mm high, https://www.keyelco.com/userAssets/file/M70p39.pdf"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6dfa7624-26e9-4f61-b3ac-f49250abf478")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
-	)
-	(attr smd)
-	(fp_line
-		(start -32.5 -8)
-		(end -32.5 8)
-		(stroke
-			(width 0.4)
-			(type solid)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -32.61 -9.11)
+			(end 32.61 9.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "420112bc-454f-438d-941d-a11b663359a0")
 		)
-		(layer "F.SilkS")
-		(uuid "037a9fae-9775-4bc9-93f6-9b360d406a48")
-	)
-	(fp_line
-		(start -32.5 -8)
-		(end 32.5 -8)
-		(stroke
-			(width 0.4)
-			(type solid)
+		(fp_rect
+			(start -38.45 -9.5)
+			(end 38.45 9.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "8937abac-293f-40d8-887e-9600a586429b")
 		)
-		(layer "F.SilkS")
-		(uuid "cd87a42a-7cbc-4c6f-9a83-e6cf734f0720")
-	)
-	(fp_line
-		(start -32.5 8)
-		(end 32.5 8)
-		(stroke
-			(width 0.4)
-			(type solid)
+		(fp_line
+			(start -32.5 -5.55)
+			(end -18.15 -5.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f56b8ea5-c2a7-49c4-ac3e-8e6c6ce202c9")
 		)
-		(layer "F.SilkS")
-		(uuid "264514ec-6bb3-4869-851f-822e9a518708")
-	)
-	(fp_line
-		(start 32.5 -8)
-		(end 32.5 8)
-		(stroke
-			(width 0.4)
-			(type solid)
+		(fp_line
+			(start -32.5 5.55)
+			(end -18.15 5.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f2d60319-ab1a-475c-81a7-304013287034")
 		)
-		(layer "F.SilkS")
-		(uuid "095ea139-e916-4f1c-a2f6-37a83ed05b00")
-	)
-	(fp_rect
-		(start -1.5 -4)
-		(end -0.5 4)
-		(stroke
-			(width 0.1)
-			(type solid)
+		(fp_line
+			(start -18.15 -5.55)
+			(end -18.15 5.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5bb0598b-3c62-4279-a10c-dfef31a2bfc6")
 		)
-		(fill yes)
-		(layer "F.SilkS")
-		(uuid "07e8a5ea-74e8-45b7-97e2-d4c34c853571")
-	)
-	(fp_rect
-		(start 0.5 -2)
-		(end 2 2)
-		(stroke
-			(width 0.1)
-			(type solid)
+		(fp_line
+			(start 18.15 -5.55)
+			(end 18.15 5.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3243dfbc-e64e-4c74-b9d1-28d14a6389d3")
 		)
-		(fill yes)
-		(layer "F.SilkS")
-		(uuid "4101b4ab-b668-495d-bb3b-a06bc4d8022f")
-	)
-	(fp_text user "-"
-		(at 14 0 90)
-		(unlocked yes)
-		(layer "F.SilkS")
-		(uuid "2307dfe9-788f-412a-83f8-147c51a56ebf")
-		(effects
-			(font
-				(size 4 4)
-				(thickness 0.5)
+		(fp_line
+			(start 18.15 -5.55)
+			(end 32.5 -5.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "41901351-a004-44d1-bdf6-4dabf936fbc1")
+		)
+		(fp_line
+			(start 18.15 5.55)
+			(end 32.5 5.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d63e031f-1897-4be0-82c7-cb25db2bff60")
+		)
+		(fp_poly
+			(pts
+				(xy -38.05 -5.55) (xy -32.5 -5.55) (xy -32.5 -9) (xy 32.5 -9) (xy 32.5 -5.55) (xy 38.05 -5.55) (xy 38.05 5.55)
+				(xy 32.5 5.55) (xy 32.5 9) (xy -32.5 9) (xy -32.5 5.55) (xy -38.05 5.55)
+			)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "f5688cf4-56fa-411e-88b4-a98a2205177d")
+		)
+		(fp_text user "+"
+			(at -14 0 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "c5b91197-8027-4682-94a1-214ff95fafa3")
+			(effects
+				(font
+					(size 3 3)
+					(thickness 0.45)
+				)
 			)
 		)
-	)
-	(fp_text user "+"
-		(at -14 0 90)
-		(unlocked yes)
-		(layer "F.SilkS")
-		(uuid "a49979aa-5c57-434a-8e46-56db6a21587a")
-		(effects
-			(font
-				(size 4 4)
-				(thickness 0.5)
+		(fp_text user "-"
+			(at 14 0 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "f9b98f72-dd75-4827-8922-9fc49ae1d410")
+			(effects
+				(font
+					(size 3 3)
+					(thickness 0.45)
+				)
 			)
 		)
-	)
-	(fp_text user "${REFERENCE}"
-		(at 0 6.5 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(uuid "55bdb0e0-1e9d-4979-8e39-d68a8e88e75c")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
+		(fp_text user "+"
+			(at -26 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "3ef6a381-08cc-4655-896b-5f2ca324ee11")
+			(effects
+				(font
+					(size 2 2)
+					(thickness 0.3)
+				)
 			)
 		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "55bdb0e0-1e9d-4979-8e39-d68a8e88e75c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -36.1 0)
+			(size 4.2 3.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.075758)
+			(uuid "b1a54fcd-425e-4716-bd6b-241ed53bb81a")
+		)
+		(pad "1" smd roundrect
+			(at -20.1 0)
+			(size 4.3 5.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.05814)
+			(uuid "ffc96f44-efb2-4dc1-89c3-0aee0e6b63f4")
+		)
+		(pad "2" smd roundrect
+			(at 20.1 0)
+			(size 4.3 5.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.05814)
+			(uuid "4bc376d5-f786-433b-b8d5-3a1a53ea46d0")
+		)
+		(pad "2" smd roundrect
+			(at 36.1 0)
+			(size 4.2 3.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.075758)
+			(uuid "27eb9210-4841-453d-b949-01487bb4b3df")
+		)
+		(embedded_fonts no)
 	)
-	(pad "1" smd roundrect
-		(at -37.23 0)
-		(size 4.24 3.3)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.15)
-		(uuid "b1a54fcd-425e-4716-bd6b-241ed53bb81a")
-	)
-	(pad "1" smd roundrect
-		(at -21.22 0)
-		(size 4.24 5.2)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.15)
-		(uuid "ffc96f44-efb2-4dc1-89c3-0aee0e6b63f4")
-	)
-	(pad "2" smd roundrect
-		(at 21.22 0)
-		(size 4.24 5.2)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.15)
-		(uuid "4bc376d5-f786-433b-b8d5-3a1a53ea46d0")
-	)
-	(pad "2" smd roundrect
-		(at 37.23 0)
-		(size 4.24 3.3)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(roundrect_rratio 0.15)
-		(uuid "27eb9210-4841-453d-b949-01487bb4b3df")
-	)
-	(embedded_fonts no)
 )

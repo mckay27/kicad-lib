@@ -1,256 +1,207 @@
-(footprint "LED_SK6812MINI-HS_PLCC4_3.5x3.5mm_P1.75mm"
-	(version 20260901)
-	(generator "pcbnew")
-	(generator_version "10.99")
-	(layer "F.Cu")
-	(descr "3.5mm x 3.5mm PLCC4 Addressable RGB LED NeoPixel, https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf")
-	(tags "LED RGB NeoPixel Mini PLCC-4 3535")
-	(property "Reference" "REF**"
-		(at 0 -2.75 0)
-		(layer "F.SilkS")
-		(uuid "5a11e3a0-df26-4e1e-8b8f-efb3ead5086b")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "11.0")
+	(footprint "LED_SK6812MINI-HS_PLCC4_3.5x3.5mm_P1.75mm"
+		(layer "F.Cu")
+		(descr "Opsco SK6812MINI-HS addressable RGB LED (NeoPixel mini, integrated driver), PLCC4 3.5x3.5x1.95 mm, pins 1=GND 2=DIN 3=VDD 4=DOUT (same numbering as symbol LED:SK6812), datasheet land pattern 1.5x1.0 mm pads, 3.3x1.8 mm centres, https://www.lcsc.com/datasheet/C2922787.pdf")
+		(tags "LED RGB addressable NeoPixel Mini SK6812MINI-HS Opsco PLCC4 3535")
+		(property "Reference" "REF**"
+			(at 0 -2.9 0)
+			(layer "F.SilkS")
+			(uuid "4309813c-2582-4f62-b72a-9eb9aa8e1a08")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
-	)
-	(property "Value" "LED_SK6812MINI-HS_PLCC4_3.5x3.5mm_P1.75mm"
-		(at 0 3.25 0)
-		(layer "F.Fab")
-		(uuid "e06e35b3-e0aa-45c8-9c4c-d6ce7c824750")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
+		(property "Value" "LED_SK6812MINI-HS_PLCC4_3.5x3.5mm_P1.75mm"
+			(at 0 2.9 0)
+			(layer "F.Fab")
+			(uuid "dacf220b-6cd1-4605-bfe2-a7d731f2cfaa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
-	)
-	(property "Datasheet" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "d1d514e2-b75a-404f-8c89-2ef6fd656f2a")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2922787.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a43f844c-ec94-4f58-87b1-008730a9adbb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
-	)
-	(property "Description" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "c9b5b815-b514-4091-86c6-0a3e60819067")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
+		(property "Description" "Opsco SK6812MINI-HS addressable RGB LED (NeoPixel mini, integrated driver), PLCC4 3.5x3.5x1.95 mm, pins 1=GND 2=DIN 3=VDD 4=DOUT (same numbering as symbol LED:SK6812), datasheet land pattern 1.5x1.0 mm pads, 3.3x1.8 mm centres, https://www.lcsc.com/datasheet/C2922787.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f03cd017-3b32-4641-8bb2-10c7135db6be")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
-	)
-	(attr smd)
-	(duplicate_pad_numbers_are_jumpers no)
-	(fp_line
-		(start -2.8 -2)
-		(end -2.8 2)
-		(stroke
-			(width 0.12)
-			(type default)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.86 -1.86)
+			(end 1.86 -1.86)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6ecea90d-f2bc-4358-8838-d5949213f9ae")
 		)
-		(layer "F.SilkS")
-		(uuid "43adbbe1-6a98-41f5-898f-b826717c1132")
-	)
-	(fp_line
-		(start -2.8 -2)
-		(end 2.8 -2)
-		(stroke
-			(width 0.12)
-			(type solid)
+		(fp_line
+			(start -1.86 1.86)
+			(end 2.67 1.86)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f58c0a40-2c6c-4e39-89db-247fc6a5fc9d")
 		)
-		(layer "F.SilkS")
-		(uuid "ac05fd60-c7fe-4ebc-afdb-bb03a9433555")
-	)
-	(fp_line
-		(start -2.8 2)
-		(end 2.2 2)
-		(stroke
-			(width 0.12)
-			(type solid)
+		(fp_line
+			(start 2.67 1.86)
+			(end 2.67 1.2)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "99065320-273c-4201-ae5a-f4edce74275e")
 		)
-		(layer "F.SilkS")
-		(uuid "8b9d6599-795e-4cf4-ba1d-7057604a3bdf")
-	)
-	(fp_line
-		(start 2.8 1.4)
-		(end 2.2 2)
-		(stroke
-			(width 0.12)
-			(type default)
+		(fp_rect
+			(start -2.65 -2)
+			(end 2.65 2)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "c8233029-419c-416d-ae07-ce11ca98bd24")
 		)
-		(layer "F.SilkS")
-		(uuid "512f89f0-756e-4428-87af-703f4214a630")
-	)
-	(fp_line
-		(start 2.8 1.4)
-		(end 2.8 -2)
-		(stroke
-			(width 0.12)
-			(type solid)
+		(fp_line
+			(start -1.75 -1.75)
+			(end 1.75 -1.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "085bd7c3-4545-49dd-b392-5d5b4006071d")
 		)
-		(layer "F.SilkS")
-		(uuid "a7837fa2-fcb5-49a9-a046-9741da620195")
-	)
-	(fp_line
-		(start -2.8 -2)
-		(end -2.8 2)
-		(stroke
-			(width 0.05)
-			(type solid)
+		(fp_line
+			(start -1.75 1.75)
+			(end -1.75 -1.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "86bb7a9c-3d2b-4e25-8b94-b27fe3571f6a")
 		)
-		(layer "F.CrtYd")
-		(uuid "72992e62-bce9-4f6e-9406-5d626166f6e0")
-	)
-	(fp_line
-		(start -2.8 2)
-		(end 2.8 2)
-		(stroke
-			(width 0.05)
-			(type solid)
+		(fp_line
+			(start 0.95 1.75)
+			(end -1.75 1.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5b3b2d87-45bd-4a30-99e3-4377cf934869")
 		)
-		(layer "F.CrtYd")
-		(uuid "3407ab69-504c-4f7b-94c8-4b7d0f807fa5")
-	)
-	(fp_line
-		(start 2.8 -2)
-		(end -2.8 -2)
-		(stroke
-			(width 0.05)
-			(type solid)
+		(fp_line
+			(start 1.75 -1.75)
+			(end 1.75 0.95)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6e77f7f7-17e8-4af3-b7b9-79bbcb5fe9df")
 		)
-		(layer "F.CrtYd")
-		(uuid "618d036d-5236-45e6-9dcf-8d85a1b73eed")
-	)
-	(fp_line
-		(start 2.8 2)
-		(end 2.8 -2)
-		(stroke
-			(width 0.05)
-			(type solid)
+		(fp_line
+			(start 1.75 0.95)
+			(end 0.95 1.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8ba5cfd1-7957-4b0d-ac85-4ec2fc08a6ba")
 		)
-		(layer "F.CrtYd")
-		(uuid "b6c113c4-050a-4055-bd0b-88b68607e013")
-	)
-	(fp_line
-		(start -1.75 -1.75)
-		(end -1.75 1.75)
-		(stroke
-			(width 0.1)
-			(type solid)
+		(fp_circle
+			(center 0 0)
+			(end 1.5 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "b06c6aba-59ca-49f3-ab48-015807768c69")
 		)
-		(layer "F.Fab")
-		(uuid "4bf15588-8141-4eed-9b3c-61f1a0af2e71")
-	)
-	(fp_line
-		(start -1.75 1.75)
-		(end 1.75 1.75)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.Fab")
-		(uuid "edf08d44-29ab-41d0-b891-6908b9c35b30")
-	)
-	(fp_line
-		(start 1.75 -1.75)
-		(end -1.75 -1.75)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.Fab")
-		(uuid "d059dc71-e93e-4c09-98bd-8587f16853ad")
-	)
-	(fp_line
-		(start 1.75 0.75)
-		(end 0.75 1.75)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.Fab")
-		(uuid "f77e6c0b-1ee4-4a22-9ff5-561d1f4206d5")
-	)
-	(fp_line
-		(start 1.75 1.75)
-		(end 1.75 -1.75)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(layer "F.Fab")
-		(uuid "697d65c4-63d2-4b60-b801-a3800fcf954c")
-	)
-	(fp_circle
-		(center 0 0)
-		(end 0 -1.5)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.Fab")
-		(uuid "974be58e-74de-4e07-947f-98852335e05c")
-	)
-	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
-		(layer "F.Fab")
-		(uuid "44968780-5c6b-43a0-9bc4-76ab950d885b")
-		(effects
-			(font
-				(size 0.5 0.5)
-				(thickness 0.1)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "993d8226-010d-4b52-b2e0-3393d93a9293")
+			(effects
+				(font
+					(size 0.7 0.7)
+					(thickness 0.105)
+				)
 			)
 		)
-	)
-	(pad "1" smd rect
-		(at 1.75 0.875)
-		(size 1.6 0.85)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "80a855b4-41b1-40fc-89fa-5d46a84d59c1")
-	)
-	(pad "2" smd rect
-		(at 1.75 -0.875)
-		(size 1.6 0.85)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "bf51f97d-70b8-403d-b9e7-1c48bc155b9d")
-	)
-	(pad "3" smd rect
-		(at -1.75 -0.875)
-		(size 1.6 0.85)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "3aa8cc5d-54e5-4038-aae5-88b9a0043bb9")
-	)
-	(pad "4" smd rect
-		(at -1.75 0.875)
-		(size 1.6 0.85)
-		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "9a5b3312-e555-4b96-8d26-1be1020a0691")
-	)
-	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm.step"
-		(offset
-			(xyz 0 0 0)
+		(pad "1" smd rect
+			(at 1.65 0.9)
+			(size 1.5 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "3b387f60-e12f-43cb-9bf9-158b6db4e5ba")
 		)
-		(scale
-			(xyz 1 1 1)
+		(pad "2" smd rect
+			(at 1.65 -0.9)
+			(size 1.5 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "5d93ae4e-821e-4d7f-a25e-d59cab7cd696")
 		)
-		(rotate
-			(xyz 0 0 0)
+		(pad "3" smd rect
+			(at -1.65 -0.9)
+			(size 1.5 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "93896e41-b97e-496c-a702-6dfde765ec61")
+		)
+		(pad "4" smd rect
+			(at -1.65 0.9)
+			(size 1.5 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "0b019c33-19a1-40e1-8f2f-c7e1a52487c0")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_WS2812B-Mini_PLCC4_3.5x3.5mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
 		)
 	)
 )

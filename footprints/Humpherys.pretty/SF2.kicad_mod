@@ -1,300 +1,368 @@
-(footprint "SF2"
-	(version 20260901)
-	(generator "pcbnew")
-	(generator_version "10.99")
-	(layer "F.Cu")
-	(property "Reference" "REF**"
-		(at 0 0 0)
-		(layer "F.SilkS")
-		(uuid "9c2dc7d5-f2c1-4801-af0d-46c7c77cd3ad")
-		(effects
-			(font
-				(size 0.787402 0.787402)
-				(thickness 0.15)
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "11.0")
+	(footprint "SF2"
+		(layer "F.Cu")
+		(descr "Sensirion SF2 filter cap (PTFE membrane) for SHT2x/SHT3x/SHT4x/SHTC1/SHTC3 humidity sensors, 6.0x6.0x1.9 mm with R3.2 side arcs, clips into four 1.0 mm NPTH openings on a 5.1 mm square (5.28 mm square for alignment only) centred over the sensor, PCB thickness >= 0.8 mm, https://sensirion.com/resource/datasheet/sf2")
+		(tags "Sensirion SF2 filter cap membrane humidity sensor SHT SHTC")
+		(property "Reference" "REF**"
+			(at 0 -4.3 0)
+			(layer "F.SilkS")
+			(uuid "9571784f-58cf-4306-82ff-ced38c19ade7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
-	)
-	(property "Value" "SF2"
-		(at 0 0 0)
-		(layer "F.Fab")
-		(uuid "e3387ba2-51d3-4e37-a503-d649b756d7ec")
-		(effects
-			(font
-				(size 0.787402 0.787402)
-				(thickness 0.15)
+		(property "Value" "SF2"
+			(at 0 4.3 0)
+			(layer "F.Fab")
+			(uuid "5f26373f-83c3-4593-853b-486388550f7b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
-	)
-	(property "Datasheet" ""
-		(at 0 0 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "49fb0ef2-c0df-44f6-89a2-4e5b25ed75ba")
-		(effects
-			(font
-				(size 1.27 1.27)
+		(property "Datasheet" "https://sensirion.com/resource/datasheet/sf2"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc511399-576e-42c2-8011-ead57c1b668b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
-	)
-	(property "Description" ""
-		(at 0 0 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "d4380052-ae47-4473-979a-7db924c4843b")
-		(effects
-			(font
-				(size 1.27 1.27)
+		(property "Description" "Sensirion SF2 filter cap (PTFE membrane) for SHT2x/SHT3x/SHT4x/SHTC1/SHTC3 humidity sensors, 6.0x6.0x1.9 mm with R3.2 side arcs, clips into four 1.0 mm NPTH openings on a 5.1 mm square (5.28 mm square for alignment only) centred over the sensor, PCB thickness >= 0.8 mm, https://sensirion.com/resource/datasheet/sf2"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "35a0486b-a5a9-43b2-89ec-697c68014767")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
 			)
 		)
-	)
-	(attr through_hole)
-	(duplicate_pad_numbers_are_jumpers no)
-	(fp_line
-		(start -3.5 -0.5)
-		(end -3.5 0.5)
-		(stroke
-			(width 0.127)
-			(type solid)
+		(attr exclude_from_pos_files)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -3.11 -1.1331)
+			(end -3.11 -2.03)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "af7aa063-6b80-4e68-ae50-02a2ef71cdaa")
 		)
-		(layer "F.SilkS")
-		(uuid "08aa0264-96ae-4079-85ac-f7314d5461da")
-	)
-	(fp_line
-		(start -3 -3)
-		(end -3 -1)
-		(stroke
-			(width 0.127)
-			(type solid)
+		(fp_line
+			(start -3.11 2.03)
+			(end -3.11 1.1331)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "eb5397aa-6466-4133-8cc3-f536b536e50f")
 		)
-		(layer "F.SilkS")
-		(uuid "473aa7ca-bd63-4cb8-97e4-529dd1d35ca9")
-	)
-	(fp_line
-		(start -3 -3)
-		(end -1 -3)
-		(stroke
-			(width 0.127)
-			(type solid)
+		(fp_line
+			(start -2.03 -3.11)
+			(end -1.1331 -3.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "42e7ce75-69a6-419b-9210-f64a938e3f89")
 		)
-		(layer "F.SilkS")
-		(uuid "ce363ccb-ce69-4983-9f55-ce943885e884")
-	)
-	(fp_line
-		(start -3 3)
-		(end -3 1)
-		(stroke
-			(width 0.127)
-			(type solid)
+		(fp_line
+			(start -1.1331 3.11)
+			(end -2.03 3.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "15a9b09b-680c-47f3-a243-77f1a7c452dc")
 		)
-		(layer "F.SilkS")
-		(uuid "c1ce8847-84aa-4696-884d-52b168781de4")
-	)
-	(fp_line
-		(start -3 3)
-		(end -1 3)
-		(stroke
-			(width 0.127)
-			(type solid)
+		(fp_line
+			(start 1.1331 -3.11)
+			(end 2.03 -3.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8c4baa83-d20f-42fb-beca-3d84b9b09923")
 		)
-		(layer "F.SilkS")
-		(uuid "ad691528-6144-4762-87e9-0ee27aa73bce")
-	)
-	(fp_line
-		(start -0.5 3.5)
-		(end 0.5 3.5)
-		(stroke
-			(width 0.127)
-			(type solid)
+		(fp_line
+			(start 2.03 3.11)
+			(end 1.1331 3.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6c2bcf9e-d58e-4a67-908a-691739162a76")
 		)
-		(layer "F.SilkS")
-		(uuid "0b91be2b-505c-4052-8fdd-addc81105964")
-	)
-	(fp_line
-		(start 0.5 -3.5)
-		(end -0.5 -3.5)
-		(stroke
-			(width 0.127)
-			(type solid)
+		(fp_line
+			(start 3.11 -2.03)
+			(end 3.11 -1.1331)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "09608cba-73ff-45f6-b2b6-ad0fd092f9e9")
 		)
-		(layer "F.SilkS")
-		(uuid "fdf2924f-83b5-4057-8933-45a4857f1b85")
-	)
-	(fp_line
-		(start 3 -3)
-		(end 1 -3)
-		(stroke
-			(width 0.127)
-			(type solid)
+		(fp_line
+			(start 3.11 1.1331)
+			(end 3.11 2.03)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7feaa92a-fd4b-4e89-8e06-9598ebca36f0")
 		)
-		(layer "F.SilkS")
-		(uuid "ed3ea77b-d9e2-43fc-baf2-3203fcd59bf6")
-	)
-	(fp_line
-		(start 3 -3)
-		(end 3 -1)
-		(stroke
-			(width 0.127)
-			(type solid)
+		(fp_arc
+			(start -3.11 1.1331)
+			(mid -3.31 0)
+			(end -3.11 -1.1331)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2776ace7-4040-4acb-ae3e-baf5d8e21e10")
 		)
-		(layer "F.SilkS")
-		(uuid "6dd7754b-f9b0-4e75-9bd6-f56292bdc30a")
-	)
-	(fp_line
-		(start 3 3)
-		(end 1 3)
-		(stroke
-			(width 0.127)
-			(type solid)
+		(fp_arc
+			(start -1.1331 -3.11)
+			(mid 0 -3.31)
+			(end 1.1331 -3.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e924c0fc-dbdf-45ab-85f9-7f3bdfe63649")
 		)
-		(layer "F.SilkS")
-		(uuid "db44c685-58a9-41ac-819e-5126acdaec95")
-	)
-	(fp_line
-		(start 3 3)
-		(end 3 1)
-		(stroke
-			(width 0.127)
-			(type solid)
+		(fp_arc
+			(start 1.1331 3.11)
+			(mid 0 3.31)
+			(end -1.1331 3.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8dd59ac2-0f95-4275-9400-9d3e1875a7d7")
 		)
-		(layer "F.SilkS")
-		(uuid "626df75c-4e3d-4548-b768-477fec7f27ae")
-	)
-	(fp_line
-		(start 3.5 0.5)
-		(end 3.5 -0.5)
-		(stroke
-			(width 0.127)
-			(type solid)
+		(fp_arc
+			(start 3.11 -1.1331)
+			(mid 3.31 0)
+			(end 3.11 1.1331)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "47fcd60a-9fd8-42d5-87a7-a03f08087179")
 		)
-		(layer "F.SilkS")
-		(uuid "101ced7f-bb89-4229-921e-b448a38e0f69")
-	)
-	(fp_arc
-		(start -3.5 -0.5)
-		(mid -3.353553 -0.853553)
-		(end -3 -1)
-		(stroke
-			(width 0.127)
-			(type solid)
+		(fp_rect
+			(start -3.45 -3.45)
+			(end 3.45 3.45)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "d1174492-97c8-4c63-a4ed-82c432cc623f")
 		)
-		(layer "F.SilkS")
-		(uuid "81b3df83-17e3-4c11-8459-6d9004560917")
-	)
-	(fp_arc
-		(start -3 1)
-		(mid -3.353553 0.853553)
-		(end -3.5 0.5)
-		(stroke
-			(width 0.127)
-			(type solid)
+		(fp_line
+			(start -3 -3)
+			(end -1.1136 -3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "29c46a05-569b-4222-82e4-3a87914174dd")
 		)
-		(layer "F.SilkS")
-		(uuid "26c5dec7-0331-47fa-ad2b-4c603afd9160")
-	)
-	(fp_arc
-		(start -1 -3)
-		(mid -0.853553 -3.353553)
-		(end -0.5 -3.5)
-		(stroke
-			(width 0.127)
-			(type solid)
+		(fp_line
+			(start -3 -1.1136)
+			(end -3 -3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "fa391f45-c0f1-46d6-9232-27c6fc2787c6")
 		)
-		(layer "F.SilkS")
-		(uuid "117b695b-7883-4b82-afbd-2de69df9e5de")
-	)
-	(fp_arc
-		(start -0.5 3.5)
-		(mid -0.853553 3.353553)
-		(end -1 3)
-		(stroke
-			(width 0.127)
-			(type solid)
+		(fp_line
+			(start -3 3)
+			(end -3 1.1136)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "66e2312f-17e5-4a44-8a80-78255bc67754")
 		)
-		(layer "F.SilkS")
-		(uuid "51dc9517-6791-452b-9a92-deb6cd5f945e")
-	)
-	(fp_arc
-		(start 0.5 -3.5)
-		(mid 0.853553 -3.353553)
-		(end 1 -3)
-		(stroke
-			(width 0.127)
-			(type solid)
+		(fp_line
+			(start -1.1136 3)
+			(end -3 3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "bde745b1-bab5-43db-8447-1c0612e5a8ce")
 		)
-		(layer "F.SilkS")
-		(uuid "30a5b277-06cc-4a13-9e50-025ce23d00eb")
-	)
-	(fp_arc
-		(start 1 3)
-		(mid 0.853553 3.353553)
-		(end 0.5 3.5)
-		(stroke
-			(width 0.127)
-			(type solid)
+		(fp_line
+			(start 1.1136 -3)
+			(end 3 -3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "614c9d2c-6b19-487e-9dfa-8e3c40b11c3a")
 		)
-		(layer "F.SilkS")
-		(uuid "2a65d60a-f6bf-4381-b8cc-0e502bd8d901")
-	)
-	(fp_arc
-		(start 3 -1)
-		(mid 3.353553 -0.853553)
-		(end 3.5 -0.5)
-		(stroke
-			(width 0.127)
-			(type solid)
+		(fp_line
+			(start 3 -3)
+			(end 3 -1.1136)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1e871900-dedb-47a2-9a78-f7dc9f3f44de")
 		)
-		(layer "F.SilkS")
-		(uuid "0a73aee7-9b86-4d8f-968f-c1216999a42c")
-	)
-	(fp_arc
-		(start 3.5 0.5)
-		(mid 3.353553 0.853553)
-		(end 3 1)
-		(stroke
-			(width 0.127)
-			(type solid)
+		(fp_line
+			(start 3 1.1136)
+			(end 3 3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b4c441a5-9f32-4d21-9068-a88def9b1f10")
 		)
-		(layer "F.SilkS")
-		(uuid "e4d23351-c584-4827-a313-4049c767c570")
-	)
-	(pad "" np_thru_hole circle
-		(at -2.55 -2.55)
-		(size 1 1)
-		(drill 1)
-		(layers "*.Cu" "*.Mask")
-		(uuid "8a57c366-2887-4a4b-81d2-b417de498cb5")
-	)
-	(pad "" np_thru_hole circle
-		(at -2.55 2.55)
-		(size 1 1)
-		(drill 1)
-		(layers "*.Cu" "*.Mask")
-		(uuid "fdce55d0-f675-4925-9346-2185c62d5c43")
-	)
-	(pad "" np_thru_hole circle
-		(at 2.55 -2.55)
-		(size 1 1)
-		(drill 1)
-		(layers "*.Cu" "*.Mask")
-		(uuid "e25be4f1-1536-40cf-ac30-1a044619fe22")
-	)
-	(pad "" np_thru_hole circle
-		(at 2.55 2.55)
-		(size 1 1)
-		(drill 1)
-		(layers "*.Cu" "*.Mask")
-		(uuid "c7bd4dca-71ed-4b39-9544-4d7bd55b8da4")
-	)
-	(embedded_fonts no)
-	(model "${HUMPHERYS_LIB}/3dmodels/Humpherys.3dshapes/SF2.STEP"
-		(offset
-			(xyz 0 0 0)
+		(fp_line
+			(start 3 3)
+			(end 1.1136 3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "113925ea-4d03-423d-a6a8-bf329c2f0648")
 		)
-		(scale
-			(xyz 1 1 1)
+		(fp_arc
+			(start -3 1.1136)
+			(mid -3.2 0)
+			(end -3 -1.1136)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "99185347-2e2c-4fb9-b0c4-eee915fed4cf")
 		)
-		(rotate
-			(xyz -90 -0 -0)
+		(fp_arc
+			(start -1.1136 -3)
+			(mid 0 -3.2)
+			(end 1.1136 -3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8e3edbc5-f2d0-4b4f-a1ae-c6d9c788b054")
+		)
+		(fp_arc
+			(start 1.1136 3)
+			(mid 0 3.2)
+			(end -1.1136 3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "72057301-7cca-4dc8-bf42-34df24c7c09f")
+		)
+		(fp_arc
+			(start 3 -1.1136)
+			(mid 3.2 0)
+			(end 3 1.1136)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e6eb5528-f55e-49a6-9422-e02adb8e5aae")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "4542f3b4-5880-4936-a46f-5c6d2909978b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at -2.55 -2.55)
+			(size 1 1)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(uuid "438db7fc-1632-4a0b-ad9a-4c71ce458d6b")
+		)
+		(pad "" np_thru_hole circle
+			(at -2.55 2.55)
+			(size 1 1)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(uuid "3f399344-68bf-48a3-9c0f-dac107b058c0")
+		)
+		(pad "" np_thru_hole circle
+			(at 2.55 -2.55)
+			(size 1 1)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(uuid "0b784670-da8b-4609-b0c1-3453f0b42cf6")
+		)
+		(pad "" np_thru_hole circle
+			(at 2.55 2.55)
+			(size 1 1)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(uuid "fb5ee5a1-ce95-488f-950d-ea2bef2a4974")
+		)
+		(embedded_fonts no)
+		(model "${HUMPHERYS_LIB}/3dmodels/Humpherys.3dshapes/SF2.STEP"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
 		)
 	)
 )
