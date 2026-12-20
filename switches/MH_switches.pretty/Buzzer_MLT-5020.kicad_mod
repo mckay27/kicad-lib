@@ -1,0 +1,210 @@
+(footprint "Buzzer_MLT-5020"
+	(version 20260901)
+	(generator "pcbnew")
+	(generator_version "10.99")
+	(layer "F.Cu")
+	(descr "Huaneng MLT-5020 passive magnetic SMD buzzer 5x5x2mm, 3V 4kHz 12R. Pad 1 = +, pad 2 = -, third pad is a mechanical anchor.")
+	(tags "buzzer magnetic passive SMD 5020")
+	(property "Reference" "REF**"
+		(at 0 -3.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "21e986b2-9380-4062-8a6d-00241f25ea08")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "Buzzer_MLT-5020"
+		(at 0 3.6 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "10f75746-7135-4088-9405-1a13975be9f9")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/23f5c6599ed9cb614c21ac31ad2b1106.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2660628c-a3c7-4729-bec0-f12822f2bee1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Huaneng MLT-5020 passive magnetic SMD buzzer 5x5x2mm, 3V 4kHz 12R. Pad 1 = +, pad 2 = -, third pad is a mechanical anchor."
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d2324a68-db21-452d-9cb4-12702d2992ab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.5 -2.5)
+		(end 1.5 -2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "71a434e9-7f05-46ca-b6de-cd36dce294ce")
+	)
+	(fp_line
+		(start 1.5 -2.5)
+		(end 2.5 -1.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "09ea8959-bbf6-4cfd-830f-94237a42cf02")
+	)
+	(fp_line
+		(start 2.5 -1.5)
+		(end 2.5 2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "5a105dba-14a9-45d5-8e25-f98bf82c968a")
+	)
+	(fp_line
+		(start 2.5 2.5)
+		(end -2.5 2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "787b01bb-dc9e-4d01-af4b-0d1d6e713081")
+	)
+	(fp_line
+		(start -2.5 2.5)
+		(end -2.5 -2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "2bd07b55-6ace-4ca4-a1c3-995368df592e")
+	)
+	(fp_circle
+		(center 0 -1.25)
+		(end 0.4 -1.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "aa652003-2cef-43c1-9742-a747156a0293")
+	)
+	(fp_line
+		(start -2.5 -2.62)
+		(end 1.4 -2.62)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f2dc433f-9f8b-4b4d-a042-a2d846dc58fe")
+	)
+	(fp_line
+		(start -2.5 2.62)
+		(end 2.5 2.62)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f53462af-a1df-493f-8697-73551cb971d4")
+	)
+	(fp_line
+		(start -3 1.2)
+		(end -3 2.3)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b042f3ce-17b2-441d-97ff-c37d5c139d29")
+	)
+	(fp_line
+		(start -2.95 -2.75)
+		(end 2.95 -2.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "17d2581e-fa61-4031-bde0-9562b4eeb849")
+	)
+	(fp_line
+		(start 2.95 -2.75)
+		(end 2.95 2.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "436379e8-d9e4-4049-90fd-8c637f43a496")
+	)
+	(fp_line
+		(start 2.95 2.75)
+		(end -2.95 2.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "c542ba50-7bf8-427c-9891-394e9fecb4d1")
+	)
+	(fp_line
+		(start -2.95 2.75)
+		(end -2.95 -2.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "f374cf30-f365-4a3d-9772-4e73175835d7")
+	)
+	(pad "1" smd rect
+		(at -1.85 1.75)
+		(size 1.7 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3b24a3e1-b360-4cbd-b358-a22909eede3f")
+	)
+	(pad "2" smd rect
+		(at 1.85 1.75)
+		(size 1.7 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9f97cb58-8684-48b3-bf1a-8079027f1c15")
+	)
+	(pad "" smd rect
+		(at -1.85 -1.75)
+		(size 1.7 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7cec25f8-d85f-4437-a7c0-fb6804cc01c0")
+	)
+	(embedded_fonts no)
+)
