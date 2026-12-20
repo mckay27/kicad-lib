@@ -529,7 +529,7 @@
 		(uuid "efd12c54-d13a-4594-b9bb-30aae9d049f3")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../kicad-lib/connectors/3d-models/USB4730-GF-A.STEP"
+	(model "${HUMPHERYS_LIB}/3dmodels/Humpherys.3dshapes/USB4730-GF-A.STEP"
 		(offset
 			(xyz 0 -3 0)
 		)

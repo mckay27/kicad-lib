@@ -286,7 +286,7 @@
 		(uuid "c7bd4dca-71ed-4b39-9544-4d7bd55b8da4")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../kicad-lib/ics/3d-models/SF2.STEP"
+	(model "${HUMPHERYS_LIB}/3dmodels/Humpherys.3dshapes/SF2.STEP"
 		(offset
 			(xyz 0 0 0)
 		)

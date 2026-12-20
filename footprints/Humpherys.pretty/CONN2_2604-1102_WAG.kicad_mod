@@ -441,7 +441,7 @@
 		(uuid "db170197-f33f-4fee-be1e-34ad8aea5551")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../../kicad-lib/connectors/3d-models/2604-1102.stp"
+	(model "${HUMPHERYS_LIB}/3dmodels/Humpherys.3dshapes/2604-1102.stp"
 		(offset
 			(xyz 7.3 -8.2 0)
 		)

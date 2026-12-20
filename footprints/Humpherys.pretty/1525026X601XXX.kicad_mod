@@ -739,7 +739,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../kicad-lib/connectors/3d-models/1525026X601XXX.stp"
+	(model "${HUMPHERYS_LIB}/3dmodels/Humpherys.3dshapes/1525026X601XXX.stp"
 		(offset
 			(xyz 0.899796 -0.9151 3.410554)
 		)

@@ -256,7 +256,7 @@
 		(uuid "7742062f-87d1-4a01-b558-34fe13db6e2f")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../../kicad-lib/switches/3d-models/G6CK_1117P_US.step"
+	(model "${HUMPHERYS_LIB}/3dmodels/Humpherys.3dshapes/G6CK_1117P_US.step"
 		(offset
 			(xyz -10.14 0.1 0)
 		)

@@ -313,7 +313,7 @@
 		(uuid "80fb0af8-bd7e-46b0-822b-2f4f194982a4")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../kicad-lib/ics/3d-models/WL-SFSW.stp"
+	(model "${HUMPHERYS_LIB}/3dmodels/Humpherys.3dshapes/WL-SFSW.stp"
 		(offset
 			(xyz 0 0.25 0.5)
 		)

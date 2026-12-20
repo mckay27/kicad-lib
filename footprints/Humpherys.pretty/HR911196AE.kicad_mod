@@ -355,7 +355,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../kicad-lib/connectors/3d-models/RJ45-TH_LPJK2065AONL.step"
+	(model "${HUMPHERYS_LIB}/3dmodels/Humpherys.3dshapes/RJ45-TH_LPJK2065AONL.step"
 		(offset
 			(xyz 0 5.5 13.5)
 		)
