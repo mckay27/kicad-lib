@@ -1,0 +1,26 @@
+{
+  "$schema": "https://go.kicad.org/pcm/schemas/v1",
+  "name": "Humpherys KiCad Library",
+  "description": "Symbols, footprints and 3D models for parts used in McKay Humpherys' projects.",
+  "description_full": "A single flat library of symbols, footprints and 3D models: connectors, displays, ICs, microcontrollers, power parts, switches and transistors.\n\nSource and issues: https://github.com/mckay27/kicad-lib",
+  "identifier": "com.github.mckay27.kicad-lib",
+  "type": "library",
+  "author": {
+    "name": "McKay Humpherys",
+    "contact": {
+      "github": "https://github.com/mckay27"
+    }
+  },
+  "maintainer": {
+    "name": "McKay Humpherys",
+    "contact": {
+      "github": "https://github.com/mckay27"
+    }
+  },
+  "license": "CC-BY-SA-4.0",
+  "resources": {
+    "homepage": "https://github.com/mckay27/kicad-lib"
+  },
+  "tags": ["symbols", "footprints", "models"],
+  "versions": []
+}
