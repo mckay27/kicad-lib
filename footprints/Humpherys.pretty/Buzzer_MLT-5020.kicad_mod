@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "Buzzer_MLT-5020"
 		(layer "F.Cu")
-		(descr "Huaneng MLT-5020 passive magnetic SMD buzzer 5x5x2mm, 3V 4kHz 12R. Pad 1 = +, pad 2 = -, third pad is a mechanical anchor.")
+		(descr "Huawha (Jiangsu Huawha Electronics) MLT-5020 passive magnetic SMD buzzer 5x5x2mm, 3V 4kHz 12R. Pad 1 = +, pad 2 = -, third pad is a mechanical anchor, https://datasheet.lcsc.com/datasheet/pdf/23f5c6599ed9cb614c21ac31ad2b1106.pdf")
 		(tags "buzzer magnetic passive SMD 5020")
 		(property "Reference" "REF**"
 			(at 0 -3.5 0)
@@ -43,7 +43,7 @@
 				)
 			)
 		)
-		(property "Description" "Huaneng MLT-5020 passive magnetic SMD buzzer 5x5x2mm, 3V 4kHz 12R. Pad 1 = +, pad 2 = -, third pad is a mechanical anchor."
+		(property "Description" "Huawha (Jiangsu Huawha Electronics) MLT-5020 passive magnetic SMD buzzer 5x5x2mm, 3V 4kHz 12R. Pad 1 = +, pad 2 = -, third pad is a mechanical anchor, https://datasheet.lcsc.com/datasheet/pdf/23f5c6599ed9cb614c21ac31ad2b1106.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -188,6 +188,18 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "aa652003-2cef-43c1-9742-a747156a0293")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0.3 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "96e7286c-d7d6-43ab-89d9-b28caf5e6298")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
 		)
 		(pad "" smd rect
 			(at -1.85 -1.75)

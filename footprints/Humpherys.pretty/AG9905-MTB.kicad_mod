@@ -4,23 +4,23 @@
 	(generator_version "11.0")
 	(footprint "AG9905-MTB"
 		(layer "F.Cu")
+		(descr "Silvertel Ag9905-MTB isolated PoE PD module (IEEE 802.3af, 5 V 9 W), SMT, 21.21x13.92x13.4 mm, hand-soldering land pattern (datasheet Fig. 22) with isolation-barrier keepout, https://silvertel.com/images/datasheets/Ag9900M-datasheet-ultra-miniature-isolated-Power-over-Ethernet-POE-module.pdf")
+		(tags "Silvertel Ag9905 Ag9905-MTB Ag9900 PoE power-over-ethernet PD module DC-DC isolated SMT")
 		(property "Reference" "REF**"
-			(at -11.5 0 90)
-			(unlocked yes)
+			(at 0 -9 0)
 			(layer "F.SilkS")
-			(uuid "f9375565-af7b-4cfe-9534-c51d4fce0c31")
+			(uuid "eeeb7902-b6c7-4c2f-9afb-d6709f4f4e05")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.1)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "AG9905-MTB"
-			(at 0 8.9 0)
-			(unlocked yes)
+			(at 0 9.2 0)
 			(layer "F.Fab")
-			(uuid "83c18ffe-8c5f-4327-85ee-f0b9379a6002")
+			(uuid "9e5c91d4-8b8b-40cf-ba44-efe3ef7be202")
 			(effects
 				(font
 					(size 1 1)
@@ -28,28 +28,26 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://silvertel.com/images/datasheets/Ag9900M-datasheet-ultra-miniature-isolated-Power-over-Ethernet-POE-module.pdf"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9cbb02c3-be34-48db-9e6d-c04092169927")
+			(uuid "8f23fb9d-8e1f-4b20-9d17-e8a8cf273e48")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Silvertel Ag9905-MTB isolated PoE PD module (IEEE 802.3af, 5 V 9 W), SMT, 21.21x13.92x13.4 mm, hand-soldering land pattern (datasheet Fig. 22) with isolation-barrier keepout, https://silvertel.com/images/datasheets/Ag9900M-datasheet-ultra-miniature-isolated-Power-over-Ethernet-POE-module.pdf"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b3a4f62a-13e3-4984-ba88-2278aeef502f")
+			(uuid "9a197cf5-eee0-415b-ac37-7a629f671d72")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -57,94 +55,93 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -10.605 -6.96)
-			(end 10.605 -6.96)
+			(start -10.715 -7.07)
+			(end 10.715 -7.07)
 			(stroke
-				(width 0.1)
+				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "05148174-1934-4ccd-8af9-d9e0c23585fe")
+			(uuid "48057cfa-1a0c-45e9-9471-867cec30ad8b")
 		)
 		(fp_line
-			(start -10.605 -4.5)
-			(end -10.605 4.5)
+			(start -10.715 -4.615)
+			(end -10.715 4.615)
 			(stroke
-				(width 0.1)
+				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "dfab83b8-71c4-40d0-8331-55d59075a837")
+			(uuid "c4bc24a9-4fab-421f-ac30-52228fc81893")
 		)
 		(fp_line
-			(start -10.605 6.96)
-			(end 5.6 6.96)
+			(start 5.735 7.07)
+			(end -10.715 7.07)
 			(stroke
-				(width 0.1)
+				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "3e0486ad-3f8e-4cb1-b0b2-bc4259be1211")
+			(uuid "63cbccbe-7183-411b-b23e-ee08cfe5cef0")
 		)
 		(fp_line
-			(start 10.605 -4.5)
-			(end 10.605 6.96)
+			(start 10.715 -4.615)
+			(end 10.715 7.07)
 			(stroke
-				(width 0.1)
+				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "9ba75c6e-e477-40b0-8698-f32da7a131f7")
+			(uuid "3b351549-a2d3-4762-bfc1-6f74034dd775")
+		)
+		(fp_line
+			(start 10.715 7.07)
+			(end 10.425 7.07)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c2181a56-216d-41b2-9e54-6f18a8583f03")
 		)
 		(fp_circle
-			(center -10.023607 7.5)
-			(end -10.123607 7.7)
+			(center -10 7.55)
+			(end -9.85 7.55)
 			(stroke
-				(width 0.1)
+				(width 0.12)
 				(type solid)
 			)
 			(fill yes)
 			(layer "F.SilkS")
-			(uuid "a7f9b718-b187-4c1a-87f7-b7f7b7409ec1")
-		)
-		(fp_circle
-			(center -10.023607 7.5)
-			(end -10.123607 7.7)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill yes)
-			(layer "F.SilkS")
-			(uuid "e70cc22f-a3fc-42e0-8bb6-d69bd69d3544")
+			(uuid "41543d1d-172a-452a-8dd5-26591228b456")
 		)
 		(fp_rect
-			(start -11.605 -7.96)
-			(end 11.605 7.96)
+			(start -11.69 -7.91)
+			(end 11.69 8.22)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "103a7aae-4542-408b-903c-044e11520dbf")
+			(uuid "705d036b-41c0-4ef3-8bc3-8f3fbb69070e")
 		)
-		(fp_rect
-			(start -10.605 -6.96)
-			(end 10.605 6.96)
+		(fp_poly
+			(pts
+				(xy -10.605 -6.96) (xy 10.605 -6.96) (xy 10.605 6.96) (xy -9.605 6.96) (xy -10.605 5.96)
+			)
 			(stroke
 				(width 0.1)
-				(type default)
+				(type solid)
 			)
 			(fill no)
 			(layer "F.Fab")
-			(uuid "18d837b0-8889-4ba5-b464-1f33cec971f7")
+			(uuid "e7a40e0f-0864-41f5-9f96-64f8bc65eb7e")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0.05 0)
-			(unlocked yes)
+			(at 0 0 0)
 			(layer "F.Fab")
-			(uuid "8e071118-b376-455f-b6b7-ea7def002efc")
+			(uuid "4754443a-0496-4500-8475-57f1209bb64e")
 			(effects
 				(font
 					(size 1 1)
@@ -156,31 +153,31 @@
 			(at -8.94 5.79)
 			(size 5 1.83)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "b650234e-e4dd-4f0b-bbce-1cf3e588c18b")
+			(uuid "29192016-41fe-4468-93d2-e2b906085d95")
 		)
 		(pad "2" smd rect
 			(at 6.91 5.47 90)
 			(size 5 1.83)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "6f2734b3-390f-46ae-bbee-7e6827a36a97")
+			(uuid "9c3a6fc3-5eca-4ac2-8c1e-5c4a8b8e7fbc")
 		)
 		(pad "3" smd rect
 			(at 9.25 5.47 90)
 			(size 5 1.83)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "630a8485-bd34-4b4c-9b46-5b1316ee2904")
+			(uuid "b72e5292-d9da-443c-a9a1-1e754cdd50e1")
 		)
 		(pad "4" smd rect
 			(at 8.94 -5.79)
 			(size 5 1.83)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "215c3278-600d-41f8-aa9b-c281c23f6211")
+			(uuid "375bcd65-bad3-4a1c-9d4a-25d879d22279")
 		)
 		(pad "5" smd rect
 			(at -8.94 -5.79)
 			(size 5 1.83)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "c8f8e6bf-bfec-4203-ae71-05fbd8cfc902")
+			(uuid "17ed09cf-f7d9-4303-af89-c5bcde82755c")
 		)
 		(zone
 			(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
@@ -189,7 +186,7 @@
 				"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
 				"In29.Cu" "In30.Cu"
 			)
-			(uuid "2e4a788f-4e35-4ab2-a4fc-95ecd9bfadf2")
+			(uuid "0668f9cf-960c-4dfd-ba3d-9e03a39b497d")
 			(hatch full 0.5)
 			(connect_pads
 				(clearance 0)
@@ -221,13 +218,13 @@
 		(embedded_fonts no)
 		(model "${HUMPHERYS_LIB}/3dmodels/Humpherys.3dshapes/Ag9900MTB.step"
 			(offset
-				(xyz -8.266839 -5.802333 2.89888)
+				(xyz -8.295 -5.79 2.899)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)

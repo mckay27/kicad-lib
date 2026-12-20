@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "Mitsumi_SIQ-02FVS3"
 		(layer "F.Cu")
-		(descr "Mitsumi SIQ-02FVS3 edge-operated rotary encoder with slide (push) switch, 15 detents, 14.5mm dial 2-4mm above the board. Origin = dial centre, terminals toward +Y, dial overhangs the board edge toward -Y; board edge no closer than Y=-4.4 (Dwgs.User line). Terminal C is split into pads C and S2 (encoder common and switch return are one terminal).")
+		(descr "Mitsumi SIQ-02FVS3 edge-operated rotary encoder with slide (push) switch, 15 detents, 14.5mm dial 2-4mm above the board. Origin = dial centre, terminals toward +Y, dial overhangs the board edge toward -Y; board edge no closer than Y=-4.4 (Dwgs.User line). Terminal C is split into pads C and S2 (encoder common and switch return are one terminal), https://datasheet.lcsc.com/datasheet/pdf/7bff72617d5a3503f5ed21ab02a77dea.pdf")
 		(tags "rotary encoder edge thumbwheel jog dial push")
 		(property "Reference" "REF**"
 			(at 0 9.4 0)
@@ -19,7 +19,7 @@
 			)
 		)
 		(property "Value" "Mitsumi_SIQ-02FVS3"
-			(at 0 3 0)
+			(at 0 10.8 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "7106306e-adc6-4f6f-99f3-a774328b8473")
@@ -43,7 +43,7 @@
 				)
 			)
 		)
-		(property "Description" "Mitsumi SIQ-02FVS3 edge-operated rotary encoder with slide (push) switch, 15 detents, 14.5mm dial 2-4mm above the board. Origin = dial centre, terminals toward +Y, dial overhangs the board edge toward -Y; board edge no closer than Y=-4.4 (Dwgs.User line). Terminal C is split into pads C and S2 (encoder common and switch return are one terminal)."
+		(property "Description" "Mitsumi SIQ-02FVS3 edge-operated rotary encoder with slide (push) switch, 15 detents, 14.5mm dial 2-4mm above the board. Origin = dial centre, terminals toward +Y, dial overhangs the board edge toward -Y; board edge no closer than Y=-4.4 (Dwgs.User line). Terminal C is split into pads C and S2 (encoder common and switch return are one terminal), https://datasheet.lcsc.com/datasheet/pdf/7bff72617d5a3503f5ed21ab02a77dea.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -59,7 +59,7 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -5.3 6.3)
+			(start -5.3 6.32)
 			(end -5.3 7.4)
 			(stroke
 				(width 0.12)
@@ -69,7 +69,7 @@
 			(uuid "ea1b5e38-a5d1-41f4-8b72-3327096317b0")
 		)
 		(fp_line
-			(start 5.3 6.3)
+			(start 5.3 6.32)
 			(end 5.3 7.4)
 			(stroke
 				(width 0.12)
@@ -99,45 +99,16 @@
 			(layer "Dwgs.User")
 			(uuid "0473753f-bb55-412b-aa84-95fdac9b7bd4")
 		)
-		(fp_line
-			(start -6.25 -4.2)
-			(end 6.25 -4.2)
+		(fp_rect
+			(start -7.5 -7.5)
+			(end 7.5 8.55)
 			(stroke
 				(width 0.05)
-				(type default)
+				(type solid)
 			)
+			(fill no)
 			(layer "F.CrtYd")
-			(uuid "1418828d-91fe-44e5-8dd6-4dbd981af8f6")
-		)
-		(fp_line
-			(start -6.25 8.55)
-			(end -6.25 -4.2)
-			(stroke
-				(width 0.05)
-				(type default)
-			)
-			(layer "F.CrtYd")
-			(uuid "c1c2ae74-5c63-4c3e-9ec1-b802ab86c1a2")
-		)
-		(fp_line
-			(start 6.25 -4.2)
-			(end 6.25 8.55)
-			(stroke
-				(width 0.05)
-				(type default)
-			)
-			(layer "F.CrtYd")
-			(uuid "2e2d2d7b-6cdf-486b-8fe0-da2364d440ac")
-		)
-		(fp_line
-			(start 6.25 8.55)
-			(end -6.25 8.55)
-			(stroke
-				(width 0.05)
-				(type default)
-			)
-			(layer "F.CrtYd")
-			(uuid "422473fc-1ff1-418e-b85c-ce9725d56216")
+			(uuid "efd32d3b-99da-4789-8c92-ec5abf509e10")
 		)
 		(fp_line
 			(start -5.15 0)
@@ -279,6 +250,30 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "e5494e19-df75-42d6-bc1d-a813f81bed38")
+		)
+		(fp_text user "Board edge"
+			(at 0 -4.85 0)
+			(unlocked yes)
+			(layer "Dwgs.User")
+			(uuid "07d227d9-e1f8-4b32-aa8b-397242537e72")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.075)
+				)
+			)
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 3 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "db9de3c6-3310-4342-bcfa-4b5c0dd34299")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
 		)
 		(pad "" smd rect
 			(at -5.4 1.3)

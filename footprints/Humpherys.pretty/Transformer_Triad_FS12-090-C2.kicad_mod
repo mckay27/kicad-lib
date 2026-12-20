@@ -4,7 +4,8 @@
 	(generator_version "11.0")
 	(footprint "Transformer_Triad_FS12-090-C2"
 		(layer "F.Cu")
-		(descr "Triad FS12-090-C2 split bobbin PCB transformer, 36.0x30.5mm body, 25.4mm high, pins 1-4 primary, pins 5-8 secondary, https://catalog.triadmagnetics.com/Asset/FS12-090-C2.pdf")
+		(descr "Triad Magnetics FS12-090-C2 split-bobbin PCB power transformer, 1.1 VA, dual primary 115 V parallel / 230 V series, dual secondary 6.3 V 0.09 A, body 36.0x30.5 mm max, 25.4 mm max high, 8 pins 6.35 mm pitch in 2 rows 30.5 mm apart, https://catalog.triadmagnetics.com/Asset/FS12-090-C2.pdf")
+		(tags "transformer power PCB split bobbin class 2 115V 230V 6.3V Triad FS12-090-C2 THT")
 		(property "Reference" "REF**"
 			(at 0 -18.155 0)
 			(layer "F.SilkS")
@@ -27,25 +28,27 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://catalog.triadmagnetics.com/Asset/FS12-090-C2.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5a349e58-2357-43a8-9b71-76dbeef91bae")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Triad Magnetics FS12-090-C2 split-bobbin PCB power transformer, 1.1 VA, dual primary 115 V parallel / 230 V series, dual secondary 6.3 V 0.09 A, body 36.0x30.5 mm max, 25.4 mm max high, 8 pins 6.35 mm pitch in 2 rows 30.5 mm apart, https://catalog.triadmagnetics.com/Asset/FS12-090-C2.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0272f8a9-ae29-4c9c-b94c-631637d53bb8")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -133,9 +136,10 @@
 			(layer "F.CrtYd")
 			(uuid "476ec64c-4e56-4a43-b556-53f38fd1a2a8")
 		)
-		(fp_rect
-			(start -18 -15.25)
-			(end 18 15.25)
+		(fp_poly
+			(pts
+				(xy -18 -15.25) (xy 18 -15.25) (xy 18 15.25) (xy -17 15.25) (xy -18 14.25)
+			)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -143,6 +147,17 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "1e0b4e4e-bdc3-40c9-99a3-d406c8fb5d87")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "08dfcb92-3a93-4fac-8e74-94bec8ad4937")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(pad "1" thru_hole rect
 			(at -9.525 15.255)

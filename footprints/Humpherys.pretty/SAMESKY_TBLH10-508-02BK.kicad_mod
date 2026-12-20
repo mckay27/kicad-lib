@@ -4,20 +4,22 @@
 	(generator_version "11.0")
 	(footprint "SAMESKY_TBLH10-508-02BK"
 		(layer "F.Cu")
+		(descr "Same Sky (CUI) TBLH10-508-02BK push-button PCB terminal block, 2 poles, 5.08 mm pitch, 2 pins per pole in 2 rows 7.0 mm apart, horizontal wire entry, 9.28x14.2 mm, 8.5 mm high, 24-16 AWG, https://www.sameskydevices.com/product/resource/tblh10-508.pdf")
+		(tags "terminal block push button screwless 5.08mm 2P Same Sky CUI TBLH10 THT")
 		(property "Reference" "REF**"
-			(at 0 -6 0)
+			(at 0 -7.4 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "fe2c263e-a91e-4fdb-8fc6-aa6ac47484af")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.1)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property "Value" "SAMESKY_TBLH10-508-02BK"
-			(at 0 15.5 0)
+			(at 0 10.6 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "7297b14d-7963-47c1-a93b-264e53818a09")
@@ -28,7 +30,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.sameskydevices.com/product/resource/tblh10-508.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41,7 +43,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Same Sky (CUI) TBLH10-508-02BK push-button PCB terminal block, 2 poles, 5.08 mm pitch, 2 pins per pole in 2 rows 7.0 mm apart, horizontal wire entry, 9.28x14.2 mm, 8.5 mm high, 24-16 AWG, https://www.sameskydevices.com/product/resource/tblh10-508.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -54,21 +56,66 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
-			(start -4.64 -5.2)
+			(start -4.75 -5.31)
+			(end 4.75 9.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "88f8ec38-5d67-41dd-bd9e-5886e3ee0f3a")
+		)
+		(fp_poly
+			(pts
+				(xy -2.54 -5.65) (xy -2.04 -6.35) (xy -3.04 -6.35)
+			)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "39608500-20f7-45a7-ba68-f713b42d6f87")
+		)
+		(fp_rect
+			(start -5.14 -5.7)
+			(end 5.14 9.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "413920da-c3e4-49e6-be5b-ac6a1eb2634a")
+		)
+		(fp_line
+			(start -4.64 7.1)
 			(end 4.64 7.1)
+			(stroke
+				(width 0.1)
+				(type dash)
+			)
+			(layer "F.Fab")
+			(uuid "62c39ff0-1e44-41c5-a4cb-c01ae8f95f80")
+		)
+		(fp_poly
+			(pts
+				(xy -4.64 -4.2) (xy -3.64 -5.2) (xy 4.64 -5.2) (xy 4.64 9) (xy -4.64 9)
+			)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(fill no)
-			(layer "F.SilkS")
-			(uuid "8ab53919-8355-4fe6-bca0-29dbb6fe3160")
+			(layer "F.Fab")
+			(uuid "cbcedfee-8cc9-4e90-91f6-38ca42b6a0f8")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 17 0)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "95e8b79b-119f-48a7-8fb0-326ddf83e209")
@@ -80,39 +127,37 @@
 			)
 		)
 		(pad "1" thru_hole roundrect
-			(at -2.54 -3.5 90)
-			(size 3 1.75)
+			(at -2.54 -3.5)
+			(size 1.75 3)
 			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(roundrect_rratio 0.5)
+			(roundrect_rratio 0.25)
 			(uuid "ce571d65-9f2b-4415-b907-d3129b8d00a3")
 		)
 		(pad "1" thru_hole roundrect
-			(at -2.54 3.5 90)
-			(size 3 1.75)
+			(at -2.54 3.5)
+			(size 1.75 3)
 			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(roundrect_rratio 0.5)
+			(roundrect_rratio 0.25)
 			(uuid "e32edd96-c46e-4ca0-87a4-aa682a14f1fa")
 		)
-		(pad "2" thru_hole roundrect
-			(at 2.54 -3.5 90)
-			(size 3 1.75)
+		(pad "2" thru_hole oval
+			(at 2.54 -3.5)
+			(size 1.75 3)
 			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(roundrect_rratio 0.5)
 			(uuid "56103fab-3ac7-4124-81d4-7b016b863d97")
 		)
-		(pad "2" thru_hole roundrect
-			(at 2.54 3.5 90)
-			(size 3 1.75)
+		(pad "2" thru_hole oval
+			(at 2.54 3.5)
+			(size 1.75 3)
 			(drill 1.2)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(roundrect_rratio 0.5)
 			(uuid "6b24e7b7-b879-47f5-843e-3fe21c57367a")
 		)
 		(embedded_fonts no)

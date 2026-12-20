@@ -4,9 +4,10 @@
 	(generator_version "11.0")
 	(footprint "Varistor_Littelfuse_TMOV14RP150E"
 		(layer "F.Cu")
-		(descr "Littelfuse TMOV14RP115E-175E thermally protected varistor, 17mm max diameter, 9mm max thickness, 7.5mm lead pitch, 2.75mm nominal lead offset")
+		(descr "Littelfuse TMOV14RP150E thermally protected varistor (TMOV series), 150 Vrms, 14 mm disc, radial, body 17.0 mm max dia x 9.0 mm max thick (115-175 Vrms ratings), 7.5 mm lead pitch (6.5-8.5), leads offset 2.75 mm nominal (1.5-4.0), 22 mm max seated height, https://www.mouser.com/datasheet/2/240/Littelfuse_Varistor_TMOV-68430.pdf")
+		(tags "varistor MOV TMOV thermally protected radial 14mm Littelfuse TMOV14RP150E")
 		(property "Reference" "REF**"
-			(at 0 -4.075 0)
+			(at 0 -5.75 0)
 			(layer "F.SilkS")
 			(uuid "41b4ba25-3503-48c5-81a7-59841a267c31")
 			(effects
@@ -17,7 +18,7 @@
 			)
 		)
 		(property "Value" "Varistor_Littelfuse_TMOV14RP150E"
-			(at 0 4.075 0)
+			(at 0 5.75 0)
 			(layer "F.Fab")
 			(uuid "128e90ad-3f5b-4a2b-9fcf-3b5012dd9638")
 			(effects
@@ -27,25 +28,27 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/240/Littelfuse_Varistor_TMOV-68430.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e1bb6c3b-80dd-4806-b8f8-08e01a83bbb2")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Littelfuse TMOV14RP150E thermally protected varistor (TMOV series), 150 Vrms, 14 mm disc, radial, body 17.0 mm max dia x 9.0 mm max thick (115-175 Vrms ratings), 7.5 mm lead pitch (6.5-8.5), leads offset 2.75 mm nominal (1.5-4.0), 22 mm max seated height, https://www.mouser.com/datasheet/2/240/Littelfuse_Varistor_TMOV-68430.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b5f39b64-9110-4292-b141-06cfdc419141")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -84,6 +87,17 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "c4cdb8e2-0715-434e-b349-f22b0c6a8f66")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "d0bebb82-b933-4e53-b8c1-2fa9cb90330f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(pad "1" thru_hole circle
 			(at -3.75 -1.375)

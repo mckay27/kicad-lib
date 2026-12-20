@@ -4,7 +4,7 @@
 	(generator_version "11.0")
 	(footprint "SW_Alps_SKSCLDE010"
 		(layer "F.Cu")
-		(descr "Alps SKSCLDE010 side-push SMD tactile switch with guide bosses, 4.85x3.55x1.25mm. Actuator toward +Y; place the board edge at Y=+1.75 (Dwgs.User line). Pads 1 = datasheet terminals 1-2, pads 2 = terminals 3-4.")
+		(descr "Alps SKSCLDE010 side-push SMD tactile switch with guide bosses, 4.85x3.55x1.25mm. Actuator toward +Y; place the board edge at Y=+1.75 (Dwgs.User line). Pads 1 = datasheet terminals 1-2, pads 2 = terminals 3-4, https://datasheet.lcsc.com/datasheet/pdf/2c6f9873d3da4de187850a5f31569576.pdf")
 		(tags "tact switch side push right angle SPST")
 		(property "Reference" "REF**"
 			(at 0 -2.5 0)
@@ -19,7 +19,7 @@
 			)
 		)
 		(property "Value" "SW_Alps_SKSCLDE010"
-			(at 0 3.1 0)
+			(at 0 3.75 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "0e6db9b2-18bf-4389-b177-a9115b16162c")
@@ -43,7 +43,7 @@
 				)
 			)
 		)
-		(property "Description" "Alps SKSCLDE010 side-push SMD tactile switch with guide bosses, 4.85x3.55x1.25mm. Actuator toward +Y; place the board edge at Y=+1.75 (Dwgs.User line). Pads 1 = datasheet terminals 1-2, pads 2 = terminals 3-4."
+		(property "Description" "Alps SKSCLDE010 side-push SMD tactile switch with guide bosses, 4.85x3.55x1.25mm. Actuator toward +Y; place the board edge at Y=+1.75 (Dwgs.User line). Pads 1 = datasheet terminals 1-2, pads 2 = terminals 3-4, https://datasheet.lcsc.com/datasheet/pdf/2c6f9873d3da4de187850a5f31569576.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -357,6 +357,30 @@
 			)
 			(layer "F.Fab")
 			(uuid "b819f346-5246-4467-808d-4eb757e7c738")
+		)
+		(fp_text user "Board edge"
+			(at 0 2.65 0)
+			(unlocked yes)
+			(layer "Dwgs.User")
+			(uuid "83cccd11-e9ef-41bb-a221-20ea5946abda")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.075)
+				)
+			)
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "3c657079-c130-4510-b09a-4a2435031b34")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -0.9)

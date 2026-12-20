@@ -4,15 +4,17 @@
 	(generator_version "11.0")
 	(footprint "m18"
 		(layer "F.Cu")
+		(descr "Milwaukee M18 battery terminal contacts, 4 slotted THT contacts (1 BAT+, 2 J1, 4 J2, 5 BAT-), 1.5x6.5 mm slots, contact field 25.5x13.0 mm inside a 32.9x27.8 mm outline, geometry owner-measured (no manufacturer datasheet)")
+		(tags "Milwaukee M18 battery terminal contact connector 18V THT")
 		(property "Reference" "REF**"
-			(at -14.5 -14.5 0)
+			(at 0 -15 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "6c59755d-3555-4aba-a86e-026efd947ac1")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -28,7 +30,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41,7 +43,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Milwaukee M18 battery terminal contacts, 4 slotted THT contacts (1 BAT+, 2 J1, 4 J2, 5 BAT-), 1.5x6.5 mm slots, contact field 25.5x13.0 mm inside a 32.9x27.8 mm outline, geometry owner-measured (no manufacturer datasheet)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -54,21 +56,80 @@
 				)
 			)
 		)
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -16.45 -13.9)
 			(end 16.45 13.9)
 			(stroke
-				(width 0.1)
+				(width 0.12)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.SilkS")
 			(uuid "bb290431-cbfc-408d-849e-f77858e30572")
 		)
+		(fp_poly
+			(pts
+				(xy 11 -8.9) (xy 11.5 -9.6) (xy 10.5 -9.6)
+			)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "ef08f347-b6ee-4bf1-b742-51bb4b814d11")
+		)
+		(fp_rect
+			(start -16.7 -14.15)
+			(end 16.7 14.15)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "8565dc0d-7bd7-4a93-8aa5-f11c5ffef2f6")
+		)
+		(fp_poly
+			(pts
+				(xy -12.75 -8.6) (xy 11.75 -8.6) (xy 12.75 -7.6) (xy 12.75 4.4) (xy -12.75 4.4)
+			)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "7594902c-27bb-49ae-bfd8-d82e8eaf9394")
+		)
+		(fp_text user "-"
+			(at -14.6 -4.1 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "ff08c7c7-31c9-4ece-818a-9a95e4c43813")
+			(effects
+				(font
+					(size 1.5 1.5)
+					(thickness 0.225)
+				)
+			)
+		)
+		(fp_text user "+"
+			(at 14.6 -4.1 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "860ba467-7e20-4654-bb0f-f0a9714f25bb")
+			(effects
+				(font
+					(size 1.5 1.5)
+					(thickness 0.225)
+				)
+			)
+		)
 		(fp_text user "${REFERENCE}"
-			(at 0 16.5 0)
+			(at 0 -2.1 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "134dcabc-6e7d-48e4-96e8-e69a2d6b6393")
