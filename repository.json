@@ -1,0 +1,16 @@
+{
+  "$schema": "https://go.kicad.org/pcm/schemas/v1#/definitions/Repository",
+  "name": "Humpherys KiCad Library",
+  "maintainer": {
+    "name": "McKay Humpherys",
+    "contact": {
+      "github": "https://github.com/mckay27"
+    }
+  },
+  "packages": {
+    "url": "https://mckay27.github.io/kicad-lib/packages.json",
+    "sha256": "ef2de60143278cc7b409ca7ce74e5765f1567e2ca7f59b4a719fe96ab32a5972",
+    "update_timestamp": 1797784725,
+    "update_time_utc": "2026-12-20 16:38:45"
+  }
+}

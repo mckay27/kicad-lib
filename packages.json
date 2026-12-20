@@ -1,0 +1,43 @@
+{
+  "packages": [
+    {
+      "name": "Humpherys KiCad Library",
+      "description": "Symbols, footprints and 3D models for parts used in McKay Humpherys' projects.",
+      "description_full": "A single flat library of symbols, footprints and 3D models: connectors, displays, ICs, microcontrollers, power parts, switches and transistors.\n\nSource and issues: https://github.com/mckay27/kicad-lib",
+      "identifier": "com.github.mckay27.kicad-lib",
+      "type": "library",
+      "author": {
+        "name": "McKay Humpherys",
+        "contact": {
+          "github": "https://github.com/mckay27"
+        }
+      },
+      "maintainer": {
+        "name": "McKay Humpherys",
+        "contact": {
+          "github": "https://github.com/mckay27"
+        }
+      },
+      "license": "CC-BY-SA-4.0",
+      "resources": {
+        "homepage": "https://github.com/mckay27/kicad-lib"
+      },
+      "tags": [
+        "symbols",
+        "footprints",
+        "models"
+      ],
+      "versions": [
+        {
+          "version": "2026.1220.1638",
+          "status": "stable",
+          "kicad_version": "11.0",
+          "download_sha256": "7224b7dc235886bc443b0d55aadb33ddc2218d9e0f7acdbc560046cff48a50ec",
+          "download_size": 4529651,
+          "install_size": 27749045,
+          "download_url": "https://github.com/mckay27/kicad-lib/releases/download/v2026.1220.1638/com_github_mckay27_kicad-lib-2026.1220.1638.zip"
+        }
+      ]
+    }
+  ]
+}
