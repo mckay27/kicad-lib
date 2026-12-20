@@ -1,0 +1,17 @@
+name: Check library
+
+on:
+  pull_request:
+  push:
+    branches-ignore: [main, gh-pages]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 pcm/check.py
+      - run: python3 pcm/build.py --version 0.0.0 --out dist

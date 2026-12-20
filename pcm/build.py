@@ -18,7 +18,7 @@ self-contained:
     where <prefix> must match KiCad's PCM "Library nickname prefix" setting.
 
 Usage:
-    python3 pcm/build.py --version 1.0.0 [--download-url URL] [--out dist]
+    python3 pcm/build.py --version 2026.1220.1405 [--download-url URL] [--out dist]
 """
 
 import argparse
@@ -30,11 +30,9 @@ import tempfile
 import zipfile
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-PCM = ROOT / "pcm"
+from libtools import LIB_NAME, ROOT, SOURCE_VAR
 
-LIB_NAME = "Humpherys"
-SOURCE_VAR = "${HUMPHERYS_LIB}"
+PCM = ROOT / "pcm"
 CONTENT_DIRS = ["symbols", "footprints", "3dmodels"]
 
 
@@ -114,13 +112,13 @@ def main() -> None:
     ap.add_argument("--version", required=True, help="Package version, e.g. 1.0.0")
     ap.add_argument("--download-url", help="Where the zip will be downloadable from")
     ap.add_argument("--out", type=Path, default=ROOT / "dist")
-    ap.add_argument("--kicad-major", type=int, default=10,
+    ap.add_argument("--kicad-major", type=int, default=11,
                     help="Minimum KiCad major version; also picks KICADnn_3RD_PARTY")
     ap.add_argument("--nickname-prefix", default="LIB_",
                     help="Must match KiCad's PCM 'Library nickname prefix' setting")
     a = ap.parse_args()
-    if not re.fullmatch(r"\d{1,4}(\.\d{1,4}){0,3}", a.version):
-        ap.error("PCM versions must look like 1, 1.2, 1.2.3 or 1.2.3.4")
+    if not re.fullmatch(r"\d{1,4}(\.\d{1,4}(\.\d{1,6})?)?", a.version):
+        ap.error("PCM versions must look like 1, 1.2 or 1.2.3 (up to 4.4.6 digits)")
     build(a.version, a.download_url, a.out, a.kicad_major, a.nickname_prefix)
 
 
