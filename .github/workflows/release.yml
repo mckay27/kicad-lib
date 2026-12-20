@@ -1,0 +1,71 @@
+name: Release PCM package
+
+# Every push to main that changes the library publishes a new PCM version,
+# numbered by UTC date and time as YYYY.MMDD.HHMM, e.g. 2026.1220.1405.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "symbols/**"
+      - "footprints/**"
+      - "3dmodels/**"
+      - "pcm/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check library
+        run: python3 pcm/check.py
+
+      - name: Build package
+        run: |
+          VERSION="$(date -u +%Y.%m%d.%H%M)"
+          TAG="v${VERSION}"
+          ZIP="com_github_mckay27_kicad-lib-${VERSION}.zip"
+          URL="https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/${ZIP}"
+          python3 pcm/build.py --version "$VERSION" --download-url "$URL" --out dist
+          echo "TAG=${TAG}" >> "$GITHUB_ENV"
+          echo "ZIP=dist/${ZIP}" >> "$GITHUB_ENV"
+
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$TAG" "$ZIP" --target "$GITHUB_SHA" --title "$TAG" --generate-notes
+
+      - name: Check out gh-pages
+        run: |
+          REMOTE="https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads origin gh-pages; then
+            git clone --depth 1 --branch gh-pages "$REMOTE" site
+          else
+            mkdir site && git -C site init -b gh-pages
+            git -C site remote add origin "$REMOTE"
+          fi
+
+      - name: Update and publish index
+        run: |
+          python3 pcm/update_index.py --release dist/release.json --site site --base-url "$BASE_URL"
+          cd site
+          touch .nojekyll
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Publish ${TAG}"
+          git push origin gh-pages

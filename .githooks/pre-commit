@@ -1,0 +1,18 @@
+#!/bin/sh
+# Fix model paths and footprint links in staged library files, then check the
+# library. Enable once per clone with:  git config core.hooksPath .githooks
+set -e
+cd "$(git rev-parse --show-toplevel)"
+
+staged=$(git diff --cached --name-only --diff-filter=ACMR -- footprints symbols)
+[ -z "$staged" ] && exit 0
+
+before=$(echo "$staged" | xargs sha1sum)
+python3 pcm/check.py --fix --quiet || {
+    echo "Library check failed; fix the errors above or commit with --no-verify." >&2
+    exit 1
+}
+# Re-stage only the staged files the fixer changed.
+echo "$before" | while read -r sum file; do
+    [ "$(sha1sum < "$file" | cut -d' ' -f1)" = "$sum" ] || git add -- "$file"
+done
